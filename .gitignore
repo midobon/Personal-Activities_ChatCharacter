@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/chat_logs/
+data/warnings.json
+data/command_settings.json
